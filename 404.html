@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<title>Red Rooster</title>
+<p><a href="/WebSite/">اطلب من ريد روستر</a></p>
+<script>
+  var parts = location.pathname.split('/');
+  if (parts[1].toLowerCase() === 'website' && parts[1] !== 'WebSite') {
+    parts[1] = 'WebSite';
+    location.replace(parts.join('/') + location.search + location.hash);
+  }
+</script>
